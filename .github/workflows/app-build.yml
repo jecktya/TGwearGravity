@@ -13,7 +13,7 @@ jobs:
       contents: write
     steps:
       # 必须设置 fetch-depth: 0，否则拿不到历史提交和 Tag，无法生成日志
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
